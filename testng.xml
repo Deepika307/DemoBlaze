@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DemoBlaze Automation Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.srm.demoblaze.listeners.TestListener"/>
+    </listeners>
+
+    <test name="DemoBlaze Functional Tests">
+        <classes>
+            <class name="com.srm.demoblaze.tests.AuthenticationTests"/>
+            <class name="com.srm.demoblaze.tests.ProductBrowseTests"/>
+            <class name="com.srm.demoblaze.tests.CartTests"/>
+            <class name="com.srm.demoblaze.tests.OrderTests"/>
+            <class name="com.srm.demoblaze.tests.FormValidationTests"/>
+        </classes>
+    </test>
+</suite>
